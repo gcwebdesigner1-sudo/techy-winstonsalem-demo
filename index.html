@@ -8,6 +8,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314171c'/%3E%3Ctext x='32' y='45' font-family='Arial Black,Arial' font-size='38' font-weight='900' fill='%233b7dd8' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobilePhoneStore","name":"Techy Winston-Salem","telephone":"+13363998006","address":{"@type":"PostalAddress","streetAddress":"3475 Pkwy Village Ct","addressLocality":"Winston-Salem","addressRegion":"NC","postalCode":"27127"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"67"},"priceRange":"$$"}
+</script>
 <style>
   :root{
     --blue:#3b7dd8;
@@ -25,7 +29,8 @@
   img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-  section{padding:92px 0}
+  section{padding:92px 0;scroll-margin-top:78px}
+  ::selection{background:var(--blue);color:#fff}
   h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.12;letter-spacing:-.02em}
   h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800;margin:.4rem 0 1rem}
   h2 b,.hero h1 b{color:var(--blue)}
@@ -45,6 +50,7 @@
   .nav ul a{font-weight:600;font-size:.95rem;color:var(--muted)}
   .nav ul a:hover{color:var(--ink)}
   .btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;border-radius:12px;padding:14px 26px;transition:.18s}
+  .btn:active{transform:translateY(0) scale(.97)}
   .btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(59,125,216,.35)}
   .btn-blue:hover{background:var(--blue-dark);transform:translateY(-2px)}
   .btn-dark{background:var(--ink);color:#fff}
@@ -78,9 +84,12 @@
   @keyframes mv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
   .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
-  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;transition:.22s}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;transition:.22s;position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue),#7db2f0);transform:scaleX(0);transform-origin:left;transition:.32s}
   .svc:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(20,30,50,.1);border-color:#c8d9f2}
-  .svc .ic{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px}
+  .svc:hover::after{transform:scaleX(1)}
+  .svc .ic{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px;transition:.25s}
+  .svc:hover .ic{background:var(--blue);transform:rotate(-6deg) scale(1.05)}
   .svc h3{font-size:1.18rem;font-weight:700;margin-bottom:8px}
   .svc p{color:var(--muted);font-size:.95rem}
 
@@ -134,8 +143,13 @@
 
   footer{border-top:1px solid var(--line);padding:34px 0;font-size:.92rem;color:var(--muted)}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-  .reveal{opacity:0;transform:translateY(24px);transition:.65s ease}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
   .reveal.in{opacity:1;transform:none}
+  .svc-grid>*:nth-child(3n+2),.steps>*:nth-child(2),.rev-grid>*:nth-child(2){transition-delay:.09s}
+  .svc-grid>*:nth-child(3n),.steps>*:nth-child(3),.rev-grid>*:nth-child(3){transition-delay:.18s}
+  .hero-ph::before{content:"";position:absolute;inset:-28px -28px auto auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(59,125,216,.22),transparent 70%);z-index:0}
+  .hero-ph .main{position:relative;z-index:1}
+  .hero-ph .chip{z-index:2}
   .float-call{display:none;position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--blue);box-shadow:0 10px 26px rgba(59,125,216,.5);place-items:center;font-size:1.4rem}
 
   @media(max-width:960px){
@@ -153,6 +167,8 @@
     .svc-grid,.rev-grid,.steps{grid-template-columns:1fr}
     .hero-ph .main{height:400px}
     .float-call{display:grid}
+    .topbar{font-size:.78rem}
+    .hero{padding:64px 0 56px}
   }
 </style>
 </head>
