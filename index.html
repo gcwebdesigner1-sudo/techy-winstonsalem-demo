@@ -62,9 +62,12 @@
 
   .hero{padding:84px 0 70px;background:linear-gradient(180deg,var(--soft),#fff)}
   .hero .wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
-  .hero h1{font-size:clamp(2.5rem,5.4vw,3.9rem);font-weight:800}
-  .hero p.sub{margin:20px 0 30px;font-size:1.13rem;color:var(--muted);max-width:520px}
-  .hero p.sub b{color:var(--ink)}
+  .hero h1{font-size:clamp(4rem,10vw,7.2rem);font-weight:800;letter-spacing:-.03em;line-height:.95}
+  .hero h1 .e{color:var(--blue)}
+  .hero .strap{font-family:'Sora',sans-serif;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--ink);font-size:clamp(.8rem,1.7vw,1.05rem);margin:14px 0 4px}
+  .hero .city{font-family:'Sora',sans-serif;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);font-size:clamp(.95rem,2vw,1.25rem);margin-bottom:24px}
+  .hero .tags{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+  .hero .tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;color:#38414d;box-shadow:0 4px 14px rgba(20,30,50,.06)}
   .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
   .trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
   .trust div b{display:block;font-family:'Sora',sans-serif;font-size:1.35rem}
@@ -174,7 +177,7 @@
 </head>
 <body>
 
-<div class="topbar">📍 Find us <b>inside the Walmart Supercenter</b> at 3475 Pkwy Village Ct, Winston-Salem</div>
+<div class="topbar">📍 <b>Inside Walmart Supercenter</b> · 3475 Pkwy Village Ct · Winston-Salem</div>
 
 <header>
   <div class="wrap nav">
@@ -196,12 +199,13 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="kicker">Winston-Salem, NC · Walk-ins welcome</span>
-      <h1>Cracked screen?<br><b>Fixed in ~25 minutes.</b></h1>
-      <p class="sub">Phones, tablets &amp; computers repaired <b>while you shop</b> — right inside the Walmart Supercenter on Pkwy Village Ct. <b>No appointment needed.</b></p>
+      <h1>T<span class="e">e</span>chy</h1>
+      <div class="strap">Repair · Install · Protect</div>
+      <div class="city">Winston-Salem, NC</div>
+      <div class="tags"><span class="tag">📍 Inside Walmart Supercenter</span><span class="tag">⚡ ~25-Min Screen Fixes</span><span class="tag">🚶 Walk-Ins Welcome</span></div>
       <div class="hero-ctas">
-        <a class="btn btn-blue" href="tel:+13363998006">📞 Get a free quote</a>
-        <a class="btn btn-line" href="#services">What we fix</a>
+        <a class="btn btn-blue" href="tel:+13363998006">📞 (336) 399-8006</a>
+        <a class="btn btn-line" href="#services">What We Fix</a>
       </div>
       <div class="trust">
         <div><b>4.9 <span class="stars">★</span></b><span>67 Google reviews</span></div>
