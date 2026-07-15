@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Techy Winston-Salem — Phone, Tablet &amp; Computer Repair Inside Walmart | (336) 399-8006</title>
+<meta name="description" content="Techy Winston-Salem repairs phones, tablets and computers inside the Walmart Supercenter on Pkwy Village Ct. Most screen repairs done in about 25 minutes. Call (336) 399-8006.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#3b7dd8;
+    --blue-dark:#2a5fae;
+    --ink:#14171c;
+    --paper:#ffffff;
+    --soft:#f2f5f9;
+    --line:#e4e9f0;
+    --muted:#5b6675;
+    --r:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  section{padding:92px 0}
+  h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.12;letter-spacing:-.02em}
+  h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:800;margin:.4rem 0 1rem}
+  h2 b,.hero h1 b{color:var(--blue)}
+  .kicker{font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-size:.85rem}
+  .lead{color:var(--muted);font-size:1.06rem;max-width:600px}
+  .lead b,.step p b,.svc p b,.c-item p b{color:var(--ink)}
+
+  .topbar{background:var(--ink);color:#fff;text-align:center;font-size:.92rem;padding:9px 16px}
+  .topbar b{color:#8ec1ff}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.9rem;letter-spacing:-.03em;line-height:1}
+  .logo .e{color:var(--blue)}
+  .logo small{display:block;font-size:.6rem;font-weight:700;letter-spacing:.3em;color:var(--muted);text-transform:uppercase;margin-top:2px}
+  .nav ul{display:flex;gap:28px;list-style:none}
+  .nav ul a{font-weight:600;font-size:.95rem;color:var(--muted)}
+  .nav ul a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;border-radius:12px;padding:14px 26px;transition:.18s}
+  .btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(59,125,216,.35)}
+  .btn-blue:hover{background:var(--blue-dark);transform:translateY(-2px)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{transform:translateY(-2px)}
+  .btn-line{border:1.5px solid var(--line);color:var(--ink)}
+  .btn-line:hover{border-color:var(--blue);color:var(--blue)}
+  .nav .btn{padding:11px 20px;font-size:.92rem}
+  .hamb{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+
+  .hero{padding:84px 0 70px;background:linear-gradient(180deg,var(--soft),#fff)}
+  .hero .wrap{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.5rem,5.4vw,3.9rem);font-weight:800}
+  .hero p.sub{margin:20px 0 30px;font-size:1.13rem;color:var(--muted);max-width:520px}
+  .hero p.sub b{color:var(--ink)}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+  .trust div b{display:block;font-family:'Sora',sans-serif;font-size:1.35rem}
+  .trust div span{font-size:.85rem;color:var(--muted)}
+  .stars{color:#f5a623;letter-spacing:1px}
+  .hero-ph{position:relative}
+  .hero-ph .main{border-radius:24px;box-shadow:0 30px 60px rgba(20,30,50,.18);width:100%;height:520px;object-fit:cover;object-position:center 20%}
+  .chip{position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:0 12px 30px rgba(20,30,50,.14);font-weight:700;font-size:.92rem}
+  .chip.c1{bottom:26px;left:-24px}
+  .chip.c2{top:26px;right:-14px}
+  .chip span{color:var(--blue)}
+
+  .band{background:var(--ink);color:#fff;padding:16px 0;overflow:hidden;white-space:nowrap}
+  .band-track{display:inline-block;animation:mv 26s linear infinite;font-family:'Sora',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem}
+  .band-track span{margin:0 24px}
+  .band-track .dot{color:var(--blue)}
+  @keyframes mv{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;transition:.22s}
+  .svc:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(20,30,50,.1);border-color:#c8d9f2}
+  .svc .ic{width:52px;height:52px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px}
+  .svc h3{font-size:1.18rem;font-weight:700;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:.95rem}
+
+  .steps-wrap{background:var(--soft)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px 30px}
+  .step .num{font-family:'Sora',sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+  .step h3{font-size:1.3rem;margin:10px 0 8px}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  .split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .split-ph{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .split-ph img{border-radius:var(--r);border:1px solid var(--line);object-fit:cover;width:100%;height:100%}
+  .split-ph .a{grid-column:span 2;height:260px;object-position:center 30%}
+  .split-ph .b,.split-ph .c{height:200px}
+  .ticks{margin-top:26px;display:grid;gap:14px}
+  .tick{display:flex;gap:12px;align-items:start}
+  .tick .t{color:var(--blue);font-weight:800}
+  .tick p{font-size:.98rem;color:var(--muted)}
+  .tick p b{color:var(--ink)}
+
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+  .rev p{color:#3c4654;font-size:.96rem;flex:1}
+  .rev .who{display:flex;gap:12px;align-items:center}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700}
+  .rev .who b{display:block;font-size:.95rem}
+  .rev .who span{font-size:.8rem;color:var(--muted)}
+  .score-line{display:flex;align-items:center;gap:16px;margin-top:6px}
+  .score-line .n{font-family:'Sora',sans-serif;font-size:3.4rem;font-weight:800;color:var(--blue);line-height:1}
+
+  .cta{background:var(--ink);color:#fff;text-align:center;border-radius:28px;padding:76px 30px;position:relative;overflow:hidden}
+  .cta::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(59,125,216,.35),transparent 70%);top:-200px;right:-120px}
+  .cta h2{color:#fff;position:relative}
+  .cta p{color:#aab6c6;max-width:480px;margin:10px auto 30px;position:relative}
+  .cta .phone{font-family:'Sora',sans-serif;font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;color:#8ec1ff;display:block;margin-bottom:24px;position:relative}
+  .cta .btn{position:relative}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .c-item{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .c-item:last-child{border-bottom:0}
+  .c-item .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.2rem}
+  .c-item b{display:block}
+  .c-item p,.c-item a.lk{color:var(--muted);font-size:.95rem}
+  .c-item a.lk:hover{color:var(--blue)}
+  .map-ph{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);position:relative}
+  .map-ph img{width:100%;height:440px;object-fit:cover;object-position:center 25%}
+  .map-ph .ov{position:absolute;inset:auto 0 0 0;background:linear-gradient(180deg,transparent,rgba(10,14,20,.9));padding:60px 24px 22px;color:#fff}
+  .map-ph .ov b{font-family:'Sora',sans-serif}
+  .map-ph .ov p{font-size:.9rem;color:#c6d0dc}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;font-size:.92rem;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+  .reveal{opacity:0;transform:translateY(24px);transition:.65s ease}
+  .reveal.in{opacity:1;transform:none}
+  .float-call{display:none;position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--blue);box-shadow:0 10px 26px rgba(59,125,216,.5);place-items:center;font-size:1.4rem}
+
+  @media(max-width:960px){
+    .svc-grid,.rev-grid,.steps{grid-template-columns:1fr 1fr}
+    .hero .wrap,.split .wrap,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .chip.c1{left:8px}.chip.c2{right:8px}
+  }
+  @media(max-width:680px){
+    section{padding:64px 0}
+    .nav ul{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 0;border-bottom:1px solid var(--line)}
+    .nav ul.open{display:flex}
+    .nav ul li{padding:13px 26px}
+    .hamb{display:block}
+    .nav .btn span{display:none}
+    .svc-grid,.rev-grid,.steps{grid-template-columns:1fr}
+    .hero-ph .main{height:400px}
+    .float-call{display:grid}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">📍 Find us <b>inside the Walmart Supercenter</b> at 3475 Pkwy Village Ct, Winston-Salem</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo">T<span class="e">e</span>chy<small>Repair · Install · Protect</small></a>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#why">Why Techy</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-blue" href="tel:+13363998006">📞 <span>(336) 399-8006</span></a>
+      <button class="hamb" id="hamb" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Winston-Salem, NC · Walk-ins welcome</span>
+      <h1>Cracked screen?<br><b>Fixed in ~25 minutes.</b></h1>
+      <p class="sub">Phones, tablets &amp; computers repaired <b>while you shop</b> — right inside the Walmart Supercenter on Pkwy Village Ct. <b>No appointment needed.</b></p>
+      <div class="hero-ctas">
+        <a class="btn btn-blue" href="tel:+13363998006">📞 Get a free quote</a>
+        <a class="btn btn-line" href="#services">What we fix</a>
+      </div>
+      <div class="trust">
+        <div><b>4.9 <span class="stars">★</span></b><span>67 Google reviews</span></div>
+        <div><b>~25 min</b><span>typical screen repair</span></div>
+        <div><b>7 days</b><span>walk in any day</span></div>
+      </div>
+    </div>
+    <div class="hero-ph">
+      <img class="main" src="images/maps3.jpg" alt="Techy store inside Walmart Supercenter, Winston-Salem">
+      <div class="chip c1">⚡ <span>Same-visit</span> repairs</div>
+      <div class="chip c2">⭐ Rated <span>4.9/5</span> in Winston-Salem</div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span>Phone Screens</span><span class="dot">●</span><span>Batteries</span><span class="dot">●</span><span>Back Glass</span><span class="dot">●</span><span>iPads &amp; Tablets</span><span class="dot">●</span><span>Computers &amp; Laptops</span><span class="dot">●</span><span>Screen Protectors</span><span class="dot">●</span>
+    <span>Phone Screens</span><span class="dot">●</span><span>Batteries</span><span class="dot">●</span><span>Back Glass</span><span class="dot">●</span><span>iPads &amp; Tablets</span><span class="dot">●</span><span>Computers &amp; Laptops</span><span class="dot">●</span><span>Screen Protectors</span><span class="dot">●</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">Repair · Install · Protect</span>
+    <h2>If it's broken, <b>bring it in.</b></h2>
+    <p class="lead">Every major brand — iPhone, Samsung, iPad and more — with <b>the best prices in the area, hands down.</b></p>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ic">📱</div><h3>Screen Repair</h3><p><b>Most screens fixed in about 25 minutes.</b> Cracked glass, dead pixels, touch issues — done while you shop.</p></div>
+      <div class="svc reveal"><div class="ic">🔋</div><h3>Battery Replacement</h3><p>Phone dying by lunch? <b>Fresh batteries installed on the spot</b> for phones and tablets.</p></div>
+      <div class="svc reveal"><div class="ic">🪞</div><h3>Back Glass Repair</h3><p>Shattered back glass on any smartphone <b>restored to like-new</b> — not just taped over.</p></div>
+      <div class="svc reveal"><div class="ic">💻</div><h3>Computers &amp; Laptops</h3><p>Screens, keyboards, tune-ups and hardware fixes for <b>laptops and MacBooks.</b></p></div>
+      <div class="svc reveal"><div class="ic">📲</div><h3>iPads &amp; Tablets</h3><p>Cracked iPad glass, charging issues, batteries — <b>repaired quickly and explained clearly.</b></p></div>
+      <div class="svc reveal"><div class="ic">🛡️</div><h3>Install &amp; Protect</h3><p>Premium cases and <b>professionally installed screen protectors</b> so you don't come back with round two.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="steps-wrap">
+  <div class="wrap">
+    <span class="kicker">No appointment. No waiting list.</span>
+    <h2>Drop it off, <b>keep shopping.</b></h2>
+    <div class="steps">
+      <div class="step reveal"><div class="num">Step 1</div><h3>Walk in</h3><p>Find us inside the Walmart Supercenter on Pkwy Village Ct. <b>Free diagnostic, up-front price</b> — before we touch a screw.</p></div>
+      <div class="step reveal"><div class="num">Step 2</div><h3>Shop while we fix</h3><p>Grab your groceries. <b>Most repairs are done in about 25 minutes</b> — we'll have it ready before checkout.</p></div>
+      <div class="step reveal"><div class="num">Step 3</div><h3>Walk out fixed</h3><p>Test it before you leave. <b>Quality parts, speedy service, fair prices</b> — that's the whole formula.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="split">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Why Winston-Salem picks Techy</span>
+      <h2>Big-store convenience, <b>small-shop care.</b></h2>
+      <div class="ticks">
+        <div class="tick reveal"><span class="t">✓</span><p><b>4.9 stars across 67 Google reviews</b> — earned one happy customer at a time.</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>"Best prices in the area hands down, and the fastest"</b> — straight from a customer review.</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>Everything explained before you pay.</b> No jargon, no surprise fees, no pressure.</p></div>
+        <div class="tick reveal"><span class="t">✓</span><p><b>One convenient stop</b> — repair your phone on the same trip as your grocery run.</p></div>
+      </div>
+      <div style="margin-top:30px"><a class="btn btn-dark" href="tel:+13363998006">📞 Call (336) 399-8006</a></div>
+    </div>
+    <div class="split-ph">
+      <img class="a reveal" src="images/maps1.jpg" alt="Accessory wall inside Techy Winston-Salem">
+      <img class="b reveal" src="images/maps2.jpg" alt="Cracked iPhone before repair at Techy" style="object-position:center 35%">
+      <img class="c reveal" src="images/maps4.jpg" alt="Techy Winston-Salem service counter">
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <span class="kicker">Real Google reviews</span>
+    <h2>Rated <b>4.9 out of 5</b> by 67 customers</h2>
+    <div class="score-line"><div class="n">4.9</div><div><div class="stars" style="font-size:1.2rem">★★★★★</div><span style="color:var(--muted);font-size:.9rem">67 Google reviews</span></div></div>
+    <div class="rev-grid">
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"Wonderful customer service and super fast. <b>Had screen repaired within 25 min.</b> Highly recommend!"</p><div class="who"><div class="av">A</div><div><b>Amy D.</b><span>Google review</span></div></div></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"The customer service is excellent — you won't feel uncomfortable at all. They give the best options and <b>the prices are affordable.</b> Highly recommended!"</p><div class="who"><div class="av">K</div><div><b>Kurt L.</b><span>Google review</span></div></div></div>
+      <div class="rev reveal"><div class="stars">★★★★★</div><p>"Awesome job repairing the screen on my iPad. Was super nice and <b>helped explain everything</b> to the questions I asked!"</p><div class="who"><div class="av">H</div><div><b>Hannah C.</b><span>Google review</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Broken device? <b style="color:#8ec1ff">Bring it by today.</b></h2>
+      <p>Free diagnostics and up-front pricing — most repairs finished the same visit.</p>
+      <a class="phone" href="tel:+13363998006">(336) 399-8006</a>
+      <a class="btn btn-blue" href="tel:+13363998006">📞 Call Techy now</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">Visit us</span>
+      <h2>Inside Walmart.<br><b>Easy to find.</b></h2>
+      <div class="c-item"><div class="ic">📍</div><div><b>Address</b><p>3475 Pkwy Village Ct, Winston-Salem, NC 27127 — <b>inside the Walmart Supercenter</b></p><a class="lk" href="https://www.google.com/maps/search/?api=1&query=Techy%20winston-salem%2C%20Winston-Salem%2C%20NC" target="_blank" rel="noopener">Open in Google Maps →</a></div></div>
+      <div class="c-item"><div class="ic">📞</div><div><b>Call or text</b><a class="lk" href="tel:+13363998006">(336) 399-8006</a></div></div>
+      <div class="c-item"><div class="ic">🕙</div><div><b>Hours</b><p>Open 7 days — doors open at 10 AM. Walk-ins always welcome.</p></div></div>
+      <div class="c-item"><div class="ic">⭐</div><div><b>4.9 stars on Google</b><p>67 reviews from Winston-Salem customers</p></div></div>
+    </div>
+    <div class="map-ph reveal">
+      <img src="images/maps3.jpg" alt="Techy sign inside Walmart Supercenter Winston-Salem">
+      <div class="ov"><b>Techy Winston-Salem</b><p>Repair · Install · Protect — inside the Walmart Supercenter, Pkwy Village Ct.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo" style="font-size:1.3rem">T<span class="e">e</span>chy</a>
+    <div>© 2026 Techy Winston-Salem · <a href="tel:+13363998006" style="color:var(--blue);font-weight:600">(336) 399-8006</a></div>
+  </div>
+</footer>
+
+<a class="float-call" href="tel:+13363998006" aria-label="Call Techy">📞</a>
+
+<script>
+  const hamb=document.getElementById('hamb'),menu=document.getElementById('menu');
+  hamb.addEventListener('click',()=>menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
